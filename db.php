@@ -13,3 +13,4 @@ if ($conn->connect_error) {
 }
 echo "Connected successfully";
 ?>
+<!-- table name:email_auth -->
